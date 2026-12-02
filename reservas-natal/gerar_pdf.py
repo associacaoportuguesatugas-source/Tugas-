@@ -7,6 +7,7 @@ from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
+from reportlab.pdfbase.pdfmetrics import stringWidth
 from reportlab.platypus import Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 AQUI = Path(__file__).parent
@@ -70,7 +71,10 @@ def criar_tabela(lista, cor, cor_linhas, sufixo="", em_branco=0):
         ("ALIGN", (1, -1), (1, -1), "RIGHT"),
         ("LINEBEFORE", (8, 0), (8, -1), 1.5, cor),
     ] + [("BACKGROUND", (8, i), (8, i), VERDE_CLARO)
-         for i, r in enumerate(lista, 1) if encomenda_definida(r)]))
+         for i, r in enumerate(lista, 1) if encomenda_definida(r)]
+      # Nomes compridos ficam com letra mais pequena para caberem na coluna
+      + [("FONTSIZE", (1, i), (1, i), 8)
+         for i, r in enumerate(lista, 1) if stringWidth(r["nome"] + sufixo, "Helvetica", 10) > 35 * mm]))
     return tabela
 
 
