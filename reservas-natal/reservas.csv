@@ -1,22 +1,21 @@
-nome;adultos;criancas;pessoas;confirmado;leitao;bacalhau;frango;menus
-Nuno Johnson;2;0;2;sim;1;;1;
-Marco Pereira;2;2;4;sim;1;1;1;3
-Carla Pereira;6;0;6;sim;2;2;2;
-Conceição;14;0;14;sim;9;3;1;13
-Lin;2;1;3;sim;1;;1;2
-Andreas Graf;2;0;2;sim;2;;;
-Mário da Costa e Faustino;2;0;2;sim;2;;;
-Miguel Lobo;4;0;4;sim;;4;;
-Botschaft;2;0;2;sim;1;1;;
-Pombas;2;0;2;sim;;2;;
-Ciborro;2;0;2;nao;;;;
-Domingos;1;0;1;sim;1;;;
-Daniel Grund;1;0;1;sim;;;;
-Emanuel;2;1;3;sim;2;;;2
-Sérgio Marques;2;0;2;sim;2;;;
-Nuno Pereira;6;1;7;sim;4;;;4
-Dias;6;0;6;sim;6;;;
-Nuno Silva;2;0;2;sim;1;;1;
-Pinto Manuel;3;0;3;sim;2;1;;
-Narciso Costa;7;1;8;sim;6;;;6
-Eduardo;5;1;6;sim;3;2;;5
+nome;adultos;criancas;pessoas;confirmado;leitao;bacalhau;frango;menus;mesa
+Nuno Johnson;2;0;2;sim;1;;1;;
+Marco Pereira;2;2;4;sim;1;1;1;3;
+Carla Pereira;6;0;6;sim;2;2;2;;
+Conceição;14;0;14;sim;9;3;1;13;
+Lin;2;1;3;sim;1;;1;2;
+Andreas Graf;2;0;2;sim;2;;;;
+Mário da Costa e Faustino;2;0;2;sim;2;;;;
+Miguel Lobo;4;0;4;sim;;4;;;
+Botschaft;2;0;2;sim;1;1;;;
+Pombas;2;0;2;sim;;2;;;
+Domingos;1;0;1;sim;1;;;;
+Daniel Grund;1;0;1;sim;;;;;
+Emanuel;2;1;3;sim;2;;;2;
+Sérgio Marques;2;0;2;sim;2;;;;
+Nuno Pereira;6;1;7;sim;4;;;4;
+Dias;6;0;6;sim;6;;;;
+Nuno Silva;2;0;2;sim;1;;1;;
+Pinto Manuel;3;0;3;sim;2;1;;;
+Narciso Costa;7;1;8;sim;6;;;6;
+Eduardo;5;1;6;sim;3;2;;5;
