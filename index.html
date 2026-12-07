@@ -55,6 +55,7 @@
   }
   *{ box-sizing: border-box; }
   html{ scroll-behavior: smooth; }
+  .star-partner-card[id]{ scroll-margin-top: 100px; }
   body{
     margin:0;
     background: var(--bg);
@@ -1215,7 +1216,7 @@
         <h3>Birchmeier Bau AG</h3>
         <p data-i18n="star_birchmeier_p">A Tuga agradece à <strong>Birchmeier Bau AG</strong> pelo apoio à nossa associação. Sediada em Döttingen, é uma empresa de construção da Birchmeier Gruppe — grupo familiar suíço na terceira geração e um dos maiores da construção no noroeste da Suíça, com cerca de 650 colaboradores. Dedica-se a obras de engenharia civil e estrutural, demolição, renovação energética de telhados e trabalhos de betão.</p>
       </div>
-      <div class="star-partner-card">
+      <div class="star-partner-card" id="haefeli-bruegger">
         <a class="star-partner-logo" href="https://www.haefeli-bruegger.ch/home/" target="_blank" rel="noopener"><img src="assets/parceiros/haefeli-bruegger.png" alt="Häfeli-Brügger AG" loading="lazy"></a>
         <h3>Häfeli-Brügger AG</h3>
         <p data-i18n="star_haefeli_p">A Tuga agradece à <strong>Häfeli-Brügger AG</strong> pelo generoso patrocínio à nossa comunidade. Sediada em Klingnau — a mesma localidade que acolhe a Tuga — é uma empresa familiar há três gerações, especializada em transportes, logística, reciclagem e gestão de resíduos na Suíça e no sul da Alemanha. Certificada ISO, trata anualmente mais de 40 000 toneladas de resíduos e opera uma das maiores centrais de biogás do país.</p>
@@ -2153,6 +2154,14 @@ function setLanguage(lang){
 document.querySelectorAll('[data-lang-btn]').forEach(btn => {
   btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang-btn')));
 });
+// ?lang=de na ligação abre a página diretamente em alemão (e mantém a âncora, ex.: #haefeli-bruegger)
+(function(){
+  var m = /[?&]lang=(pt|de)\b/.exec(location.search);
+  if (m && m[1] !== 'pt') {
+    setLanguage(m[1]);
+    if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(function(){ t.scrollIntoView(); }, 50); }
+  }
+})();
 </script>
 
 <script>document.querySelectorAll('.star-partner-card').forEach(function(card){var link=card.querySelector('a[href]');if(!link)return;var href=link.getAttribute('href');card.addEventListener('click',function(e){if(e.target.closest('a'))return;window.open(href,'_blank','noopener');});});</script>
