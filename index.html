@@ -2178,5 +2178,81 @@ document.querySelectorAll('[data-lang-btn]').forEach(btn => {
   }, 4200);
 })();
 </script>
-</script></body>
+</script><!-- ===== NATAL TUGA (início) — para remover depois das festas, apagar tudo até "NATAL TUGA (fim)". Desliga-se sozinho a 7 jan 2027. ===== -->
+<style id="natal-tuga-css">
+  .natal-luzes{position:absolute;left:0;right:0;top:100%;height:60px;pointer-events:none;overflow:hidden;z-index:51}
+  .natal-luzes svg{position:absolute;left:0;top:0;width:100%;height:30px;overflow:visible}
+  .natal-luzes .lamp{position:absolute;width:14px;height:22px;margin-left:-7px;transform-origin:50% 0;animation:natalBalanca 3s ease-in-out infinite;animation-delay:var(--d)}
+  .natal-luzes .lamp::before{content:"";position:absolute;left:3px;top:0;width:8px;height:6px;background:#3a3631;border-radius:2px}
+  .natal-luzes .lamp::after{content:"";position:absolute;left:0;top:5px;width:14px;height:18px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:radial-gradient(circle at 40% 35%,#fff 0 12%,var(--c) 45%);box-shadow:0 0 14px 5px var(--c),0 0 30px 8px var(--c);animation:natalPisca 1.6s ease-in-out infinite;animation-delay:var(--d)}
+  @keyframes natalPisca{0%,100%{opacity:1;filter:brightness(1.15)}50%{opacity:.4;filter:brightness(.7);box-shadow:0 0 4px 1px var(--c)}}
+  @keyframes natalBalanca{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+  #natal-neve{position:fixed;inset:0;pointer-events:none;z-index:45}
+  .natal-rodape{position:fixed;left:0;right:0;bottom:0;z-index:70;height:48px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,#1f4a37,#2e6b4f 30%,#8f2a24 70%,#c23b32);border-top:3px solid #e0a83b;box-shadow:0 -6px 24px rgba(0,0,0,.5);color:#f4ede0;font:700 18px/1 'Fraunces',serif;white-space:nowrap}
+  .natal-rodape .trilho{display:inline-flex;animation:natalPassa 38s linear infinite;padding-left:100%}
+  .natal-rodape .trilho span{padding-right:80px}
+  .natal-rodape b{color:#f2c96a}
+  .natal-rodape button{position:absolute;right:0;top:0;bottom:0;width:44px;border:0;background:rgba(0,0,0,.35);color:#f4ede0;font-size:20px;cursor:pointer}
+  @keyframes natalPassa{to{transform:translateX(-100%)}}
+  body.natal-com-rodape{padding-bottom:48px}
+  @media (max-width:640px){.natal-rodape{font-size:15px;height:42px}body.natal-com-rodape{padding-bottom:42px}.natal-luzes .lamp{transform:scale(.8)}}
+  @media (prefers-reduced-motion:reduce){.natal-luzes .lamp,.natal-luzes .lamp::after{animation:none}.natal-rodape .trilho{animation-duration:90s}}
+</style>
+<script id="natal-tuga-js">
+(function(){
+  if (new Date() >= new Date('2027-01-07')) return;
+  function go(){
+    var msg={
+      pt:'🎄 <b>Feliz Natal</b> a todos os sócios, famílias e amigos! &nbsp;✨&nbsp; Boas Festas e um próspero <b>2027</b> &nbsp;🎁&nbsp; Obrigado por fazerem parte da família <b>Tuga</b> ❤️ &nbsp;— Associação Portuguesa Tuga',
+      de:'🎄 <b>Frohe Weihnachten</b> allen Mitgliedern, Familien und Freunden! &nbsp;✨&nbsp; Schöne Festtage und ein gutes <b>2027</b> &nbsp;🎁&nbsp; Danke, dass ihr Teil der <b>Tuga</b>-Familie seid ❤️ &nbsp;— Associação Portuguesa Tuga'};
+    var lang=function(){return (document.documentElement.lang||'pt').slice(0,2)==='de'?'de':'pt'};
+
+    // 1) mensagem a passar no rodapé
+    if(sessionStorage.getItem('natalFechado')!=='1'){
+      var r=document.createElement('div');r.className='natal-rodape';r.setAttribute('role','marquee');
+      var tr=document.createElement('div');tr.className='trilho';r.appendChild(tr);
+      var x=document.createElement('button');x.setAttribute('aria-label','Fechar');x.textContent='×';
+      x.onclick=function(){r.remove();document.body.classList.remove('natal-com-rodape');sessionStorage.setItem('natalFechado','1')};
+      r.appendChild(x);
+      var upd=function(){var m='<span>'+msg[lang()]+'</span>';tr.innerHTML=m+m};upd();
+      new MutationObserver(upd).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+      document.body.appendChild(r);document.body.classList.add('natal-com-rodape');
+    }
+
+    // 2) cordão de luzes por baixo do menu
+    var nav=document.querySelector('nav');
+    if(nav){
+      var L=document.createElement('div');L.className='natal-luzes';nav.appendChild(L);
+      var cores=['#ff3b30','#ffd23f','#2ecc71','#3fa9ff','#ff8a00','#ff4fd8'];
+      var desenha=function(){
+        L.innerHTML='';var W=L.offsetWidth||innerWidth,passo=W<640?46:58,n=Math.ceil(W/passo),d='M0 4';
+        for(var i=0;i<n;i++){var x0=i*passo,x1=x0+passo;d+=' Q'+(x0+passo/2)+' 30 '+x1+' 4'}
+        L.insertAdjacentHTML('beforeend','<svg viewBox="0 0 '+W+' 30" preserveAspectRatio="none"><path d="'+d+'" fill="none" stroke="#2b2a26" stroke-width="2.5"/></svg>');
+        for(var j=0;j<n;j++){var b=document.createElement('div');b.className='lamp';
+          b.style.left=(j*passo+passo/2)+'px';b.style.top='15px';
+          b.style.setProperty('--c',cores[j%cores.length]);b.style.setProperty('--d',((j*0.37)%1.6)+'s');L.appendChild(b)}
+      };desenha();addEventListener('resize',desenha);
+    }
+
+    // 3) neve bem visível
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var c=document.createElement('canvas');c.id='natal-neve';document.body.appendChild(c);
+    var g=c.getContext('2d'),W,H,fl=[],dpr=Math.min(devicePixelRatio||1,2);
+    function rs(){W=innerWidth;H=innerHeight;c.width=W*dpr;c.height=H*dpr;c.style.width=W+'px';c.style.height=H+'px';g.setTransform(dpr,0,0,dpr,0,0)}rs();addEventListener('resize',rs);
+    var N=innerWidth<640?80:170;
+    function novo(y){var cristal=Math.random()<.18;return{x:Math.random()*W,y:y,cr:cristal,r:cristal?Math.random()*10+12:Math.random()*3.2+1.4,v:Math.random()*1+.6,o:Math.random()*6.28,a:Math.random()*.4+.6,rot:Math.random()*6.28}}
+    for(var k=0;k<N;k++)fl.push(novo(Math.random()*H));
+    (function t(){g.clearRect(0,0,W,H);
+      for(var j=0;j<fl.length;j++){var p=fl[j];p.y+=p.v*(p.cr?.7:1);p.o+=.012;p.x+=Math.sin(p.o)*.6;p.rot+=.01;
+        if(p.y>H+20){fl[j]=novo(-20);continue}
+        if(p.cr){g.save();g.translate(p.x,p.y);g.rotate(p.rot);g.globalAlpha=p.a;g.fillStyle='#fff';g.shadowColor='rgba(255,255,255,.8)';g.shadowBlur=6;
+          g.font=p.r+'px serif';g.textAlign='center';g.textBaseline='middle';g.fillText('❄',0,0);g.restore()}
+        else{g.beginPath();g.arc(p.x,p.y,p.r,0,6.283);g.fillStyle='rgba(255,255,255,'+p.a+')';g.shadowColor='rgba(255,255,255,.7)';g.shadowBlur=4;g.fill()}}
+      g.shadowBlur=0;requestAnimationFrame(t)})();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();
+</script>
+<!-- ===== NATAL TUGA (fim) ===== -->
+</body>
 </html>
