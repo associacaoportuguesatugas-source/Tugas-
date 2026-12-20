@@ -5,7 +5,7 @@ const q=new URLSearchParams(location.search);const names=(q.get('f')||'video.mp4
 const ok=['https://business.facebook.com','https://www.tiktok.com'];const to=q.get('to');if(!ok.includes(to)){s.textContent='destino inválido';return;}
 const files=[];for(const n of names){const r=await fetch(n,{cache:'no-store'});const b=await r.blob();
 const t=n.endsWith('.mp4')?'video/mp4':'image/jpeg';files.push(new File([b],'tuga-'+n,{type:t}));}
-if(!window.opener){s.textContent='Sem janela de origem';return;}
-window.opener.postMessage({tugaFiles:files},to);s.textContent='Enviado: '+files.length;setTimeout(()=>window.close(),1500);
+const tgt=window.opener||(window.parent!==window?window.parent:null);if(!tgt){s.textContent='Sem janela de origem';return;}
+tgt.postMessage({tugaFiles:files},to);s.textContent='Enviado: '+files.length;setTimeout(()=>window.close(),1500);
 }catch(e){s.textContent='Erro: '+e;}})();
 </script>
