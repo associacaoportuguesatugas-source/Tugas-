@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>send</title></head><body><p id="s">A enviar...</p><script>
+(async()=>{const p=new URLSearchParams(location.search);const fl=(p.get('f')||'01.jpg').split(',');const to=p.get('to')||'https://business.facebook.com';
+const files=[];for(const n of fl){const r=await fetch(n+'?v='+Date.now());const b=await r.blob();files.push(new File([b],n,{type:b.type||'image/jpeg'}));}
+const send=()=>{if(window.opener){window.opener.postMessage({tugaFiles:files},to);document.getElementById('s').textContent='Enviado '+files.length;}else{document.getElementById('s').textContent='Sem opener';}};
+send();setTimeout(send,800);setTimeout(()=>window.close(),2500);})();
+</script></body></html>
