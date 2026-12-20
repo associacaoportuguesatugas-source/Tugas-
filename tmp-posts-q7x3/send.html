@@ -1,9 +1,0 @@
-<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Tuga</title><p id="s">A enviar...</p>
-<script>
-(async()=>{const s=document.getElementById('s');try{
-const n=parseInt(new URLSearchParams(location.search).get('n')||'5');const files=[];
-for(let i=1;i<=n;i++){const r=await fetch('0'+i+'.jpg',{cache:'no-store'});const b=await r.blob();files.push(new File([b],'tuga-0'+i+'.jpg',{type:'image/jpeg'}));}
-if(!window.opener){s.textContent='Sem janela de origem';return;}
-window.opener.postMessage({tugaFiles:files},'https://business.facebook.com');s.textContent='Enviado: '+files.length;setTimeout(()=>window.close(),1500);
-}catch(e){s.textContent='Erro: '+e;}})();
-</script>
