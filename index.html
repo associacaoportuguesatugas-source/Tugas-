@@ -284,6 +284,12 @@
   .xmas-contact a{ color: var(--gold-light); text-decoration:none; font-weight:700; }
   .xmas-flyer img{ width:100%; height:auto; border-radius:18px; box-shadow: 0 18px 50px rgba(0,0,0,.45); display:block; }
   .xmas-flyer .flyer-de{ display:none; }
+  .news-grid{ grid-template-columns: 1fr 1.1fr; }
+  .news-figure{ margin:0; }
+  .news-figure img{ width:100%; height:auto; border-radius:14px; box-shadow: 0 18px 50px rgba(0,0,0,.45); display:block; }
+  .news-figure figcaption{ margin-top:12px; font-size:14px; color: var(--muted); line-height:1.5; }
+  .news-figure figcaption a{ color: var(--gold-light); font-weight:700; text-decoration:none; }
+  .event-card p a{ color: var(--gold-light); font-weight:700; text-decoration:none; white-space:nowrap; }
   html[lang="de"] .xmas-flyer .flyer-pt{ display:none; }
   html[lang="de"] .xmas-flyer .flyer-de{ display:block; }
   .wz-badge{ margin-top: 26px; }
@@ -1173,6 +1179,24 @@
             <div class="event-loc" data-i18n="eventos_f1_local">Winzerfest, Döttingen</div>
             <p data-i18n="eventos_f1_desc">Este evento já decorreu e foi um sucesso! Três dias de gastronomia portuguesa, música e convívio na nossa Taberna Tuga, na Winzerfest de Döttingen. Obrigado a todos!</p>
           </div>
+          <div class="event-card is-past">
+            <div class="event-card-top">
+              <span class="event-date" data-i18n="eventos_f2_data">5 de dezembro de 2026</span>
+              <span class="event-tag tag-past" data-i18n="eventos_f2_tag">Realizado</span>
+            </div>
+            <h3 data-i18n="eventos_f2_titulo">Jantar de Natal da Associação Portuguesa Tuga</h3>
+            <div class="event-loc" data-i18n="eventos_f2_local">Castelo de Klingnau</div>
+            <p data-i18n="eventos_f2_desc">O nosso Jantar de Natal juntou 85 sócios, famílias e amigos no Castelo de Klingnau, com música ao vivo de Rui Vieira. Uma noite inesquecível, que até foi notícia no jornal Die Botschaft. Obrigado a todos! <a href="#noticia-botschaft">Ler a notícia</a></p>
+          </div>
+          <div class="event-card is-past">
+            <div class="event-card-top">
+              <span class="event-date" data-i18n="eventos_f3_data">11 de dezembro de 2026</span>
+              <span class="event-tag tag-past" data-i18n="eventos_f3_tag">Realizado</span>
+            </div>
+            <h3 data-i18n="eventos_f3_titulo">Reunião Anual de Prestação de Contas aos Sócios</h3>
+            <div class="event-loc" data-i18n="eventos_f3_local">Reunião de sócios</div>
+            <p data-i18n="eventos_f3_desc">Na reunião anual, os sócios receberam a prestação de contas da associação, com a apresentação do relatório anual de contas, e o planeamento do ano de 2027. Obrigado a todos os sócios que participaram!</p>
+          </div>
         </div>
       </div>
       <div>
@@ -1180,21 +1204,12 @@
         <div class="events-grid">
           <div class="event-card is-upcoming">
             <div class="event-card-top">
-              <span class="event-date" data-i18n="eventos_f2_data">5 de dezembro de 2026</span>
-              <span class="event-tag tag-upcoming" data-i18n="eventos_f2_tag">Brevemente</span>
+              <span class="event-date" data-i18n="eventos_n1_data">2027</span>
+              <span class="event-tag tag-upcoming" data-i18n="eventos_n1_tag">Brevemente</span>
             </div>
-            <h3 data-i18n="eventos_f2_titulo">Jantar de Natal da Associação Portuguesa Tuga</h3>
-            <div class="event-loc" data-i18n="eventos_f2_local">Castelo de Klingnau</div>
-            <p data-i18n="eventos_f2_desc">Aperitivo às 16:00 e jantar às 20:00, com música ao vivo de Rui Vieira e muitas surpresas. Reservas limitadas.</p>
-          </div>
-          <div class="event-card is-upcoming">
-            <div class="event-card-top">
-              <span class="event-date" data-i18n="eventos_f3_data">Sexta, 11 de dezembro de 2026</span>
-              <span class="event-tag tag-upcoming" data-i18n="eventos_f3_tag">Brevemente</span>
-            </div>
-            <h3 data-i18n="eventos_f3_titulo">Reunião Anual de Prestação de Contas aos Sócios</h3>
-            <div class="event-loc" data-i18n="eventos_f3_local">Local a designar · 20:00</div>
-            <p data-i18n="eventos_f3_desc">Prestação de contas aos sócios, com a apresentação do relatório anual de contas, supervisionado por um revisor externo, e planeamento do ano de 2027. Contamos com a presença de todos os sócios!</p>
+            <h3 data-i18n="eventos_n1_titulo">Novos eventos em 2027</h3>
+            <div class="event-loc" data-i18n="eventos_n1_local">Klingnau e região</div>
+            <p data-i18n="eventos_n1_desc">Estamos a preparar o programa de 2027, com novos eventos para sócios, famílias e amigos. Fique atento ao nosso site e às nossas redes sociais!</p>
           </div>
         </div>
       </div>
@@ -1515,19 +1530,40 @@
   </div>
 </section>
 
+<section id="noticia-botschaft">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="news_eyebrow">Notícia · 9 de dezembro de 2026</div>
+      <h2 data-i18n="news_h2">📰 A Tuga no jornal Die Botschaft</h2>
+    </div>
+    <div class="xmas-grid news-grid">
+      <div class="xmas-info">
+        <p data-i18n="news_p1">O jornal regional <strong>Die Botschaft</strong> publicou um artigo sobre o nosso <strong>Jantar de Natal no Castelo de Klingnau</strong>: «Ausgelassene Weihnachtsfeier im Schloss», uma festa de Natal cheia de alegria.</p>
+        <p data-i18n="news_p2">Fomos <strong>85 pessoas</strong>, portugueses, suíços e amigos de outros países, à mesma mesa. É exatamente isto que queremos: <strong>integração, partilha e comunidade</strong>.</p>
+        <p data-i18n="news_p3">O artigo fala também dos nossos próximos projetos: aulas de alemão acessíveis, uma sede para apoio à comunidade e mais informação útil para quem vive na Suíça.</p>
+        <p data-i18n="news_p4">Um enorme obrigado à Daniela von Dach e ao jornal Die Botschaft pelo artigo, e a todos os sócios, voluntários, parceiros e convidados que tornaram esta noite possível. ❤️🇵🇹🇨🇭</p>
+      </div>
+      <figure class="news-figure">
+        <a href="assets/eventos/artigo-die-botschaft-2026-12-09.jpg" target="_blank" rel="noopener"><img src="assets/eventos/artigo-die-botschaft-2026-12-09.jpg" alt="Artigo «Ausgelassene Weihnachtsfeier im Schloss» no jornal Die Botschaft, 9 de dezembro de 2026" loading="lazy"></a>
+        <figcaption data-i18n-html="news_cap">Die Botschaft, 9 de dezembro de 2026, página 7 · <a href="assets/eventos/artigo-die-botschaft-2026-12-09.jpg" target="_blank" rel="noopener">Ver o artigo em tamanho grande</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section id="natal">
   <div class="wrap">
     <div class="section-head">
-      <div class="eyebrow" data-i18n="xmas_eyebrow">Próximo evento</div>
+      <div class="eyebrow" data-i18n="xmas_eyebrow">Evento realizado</div>
       <h2 data-i18n="xmas_h2">🎄 Jantar de Natal da Associação Portuguesa Tuga</h2>
     </div>
     <div class="xmas-grid">
       <div class="xmas-info">
-        <p data-i18n="xmas_intro">A <strong>Associação Portuguesa Tuga</strong> vai estar presente com a <strong>Taberna Tuga</strong> no nosso <strong>Jantar de Natal</strong>: uma festa especial para <strong>sócios, famílias, amigos</strong> e todos os que queiram estar presentes.</p>
-        <ul class="xmas-list" data-i18n-html="xmas_list"><li>📅 <strong>Sábado, 5 de dezembro de 2026</strong></li><li>📍 <strong>Castelo de Klingnau</strong> (Schloss Klingnau)</li><li>🥂 Aperitivo a partir das <strong>16:00</strong></li><li>🍽️ Jantar às <strong>20:00</strong></li><li>🎶 Música ao vivo com <strong>Rui Vieira</strong></li></ul>
-        <p data-i18n="xmas_limited">⚠️ <strong>Reservas limitadas.</strong> Mais informações serão apresentadas brevemente.</p>
-        <p class="xmas-contact" data-i18n-html="xmas_contact">Reservas e informações: <a href="tel:+41764025480">076 402 54 80</a> · <a href="mailto:associacaoportuguesatugas@gmail.com">associacaoportuguesatugas@gmail.com</a></p>
-        <p data-i18n="xmas_outro">Haverá <strong>surpresas</strong> e a certeza de que, juntos, faremos uma festa bonita!</p>
+        <p data-i18n="xmas_intro">No sábado, 5 de dezembro de 2026, a <strong>Associação Portuguesa Tuga</strong> celebrou o seu <strong>Jantar de Natal</strong> no Castelo de Klingnau. Foi uma noite especial com <strong>sócios, famílias e amigos</strong> de Portugal, da Suíça e de outros países.</p>
+        <ul class="xmas-list" data-i18n-html="xmas_list"><li>📅 <strong>Sábado, 5 de dezembro de 2026</strong></li><li>📍 <strong>Castelo de Klingnau</strong> (Schloss Klingnau)</li><li>👥 <strong>85 convidados</strong> à mesma mesa</li><li>🎶 Música ao vivo com <strong>Rui Vieira</strong></li><li>📰 Reportagem no jornal <strong>Die Botschaft</strong></li></ul>
+        <p data-i18n="xmas_limited">❤️ <strong>Obrigado</strong> a todos os sócios, voluntários, parceiros e convidados que tornaram esta noite possível!</p>
+        <p class="xmas-contact" data-i18n-html="xmas_contact">📰 <a href="#noticia-botschaft">Leia a notícia do jornal Die Botschaft</a></p>
+        <p data-i18n="xmas_outro">Até ao próximo Natal: juntos, fizemos uma festa bonita!</p>
       </div>
       <div class="xmas-flyer">
         <img class="flyer-pt" src="assets/eventos/jantar-natal-2026-pt.jpg" alt="Flyer do Jantar de Natal da Associação Portuguesa Tuga, 5 de dezembro de 2026, Castelo de Klingnau" loading="lazy">
@@ -1765,13 +1801,20 @@ const translations = {
     c2_h: "Tradições", c2_p: "Mantemos vivas as tradições que nos unem.",
     c3_h: "Gastronomia", c3_p: "Sabores que representam o que somos.",
     c4_h: "Convívio", c4_p: "Momentos que fortalecem laços e criam memórias.",
-    xmas_eyebrow: "Próximo evento",
+    xmas_eyebrow: "Evento realizado",
     xmas_h2: "🎄 Jantar de Natal da Associação Portuguesa Tuga",
-    xmas_intro: "A <strong>Associação Portuguesa Tuga</strong> vai estar presente com a <strong>Taberna Tuga</strong> no nosso <strong>Jantar de Natal</strong>: uma festa especial para <strong>sócios, famílias, amigos</strong> e todos os que queiram estar presentes.",
-    xmas_list: "<li>📅 <strong>Sábado, 5 de dezembro de 2026</strong></li><li>📍 <strong>Castelo de Klingnau</strong> (Schloss Klingnau)</li><li>🥂 Aperitivo a partir das <strong>16:00</strong></li><li>🍽️ Jantar às <strong>20:00</strong></li><li>🎶 Música ao vivo com <strong>Rui Vieira</strong></li>",
-    xmas_limited: "⚠️ <strong>Reservas limitadas.</strong> Mais informações serão apresentadas brevemente.",
-    xmas_contact: "Reservas e informações: <a href=\"tel:+41764025480\">076 402 54 80</a> · <a href=\"mailto:associacaoportuguesatugas@gmail.com\">associacaoportuguesatugas@gmail.com</a>",
-    xmas_outro: "Haverá <strong>surpresas</strong> e a certeza de que, juntos, faremos uma festa bonita!",
+    xmas_intro: "No sábado, 5 de dezembro de 2026, a <strong>Associação Portuguesa Tuga</strong> celebrou o seu <strong>Jantar de Natal</strong> no Castelo de Klingnau. Foi uma noite especial com <strong>sócios, famílias e amigos</strong> de Portugal, da Suíça e de outros países.",
+    xmas_list: "<li>📅 <strong>Sábado, 5 de dezembro de 2026</strong></li><li>📍 <strong>Castelo de Klingnau</strong> (Schloss Klingnau)</li><li>👥 <strong>85 convidados</strong> à mesma mesa</li><li>🎶 Música ao vivo com <strong>Rui Vieira</strong></li><li>📰 Reportagem no jornal <strong>Die Botschaft</strong></li>",
+    xmas_limited: "❤️ <strong>Obrigado</strong> a todos os sócios, voluntários, parceiros e convidados que tornaram esta noite possível!",
+    xmas_contact: "📰 <a href=\"#noticia-botschaft\">Leia a notícia do jornal Die Botschaft</a>",
+    xmas_outro: "Até ao próximo Natal: juntos, fizemos uma festa bonita!",
+    news_eyebrow: "Notícia · 9 de dezembro de 2026",
+    news_h2: "📰 A Tuga no jornal Die Botschaft",
+    news_p1: "O jornal regional <strong>Die Botschaft</strong> publicou um artigo sobre o nosso <strong>Jantar de Natal no Castelo de Klingnau</strong>: «Ausgelassene Weihnachtsfeier im Schloss», uma festa de Natal cheia de alegria.",
+    news_p2: "Fomos <strong>85 pessoas</strong>, portugueses, suíços e amigos de outros países, à mesma mesa. É exatamente isto que queremos: <strong>integração, partilha e comunidade</strong>.",
+    news_p3: "O artigo fala também dos nossos próximos projetos: aulas de alemão acessíveis, uma sede para apoio à comunidade e mais informação útil para quem vive na Suíça.",
+    news_p4: "Um enorme obrigado à Daniela von Dach e ao jornal Die Botschaft pelo artigo, e a todos os sócios, voluntários, parceiros e convidados que tornaram esta noite possível. ❤️🇵🇹🇨🇭",
+    news_cap: "Die Botschaft, 9 de dezembro de 2026, página 7 · <a href=\"assets/eventos/artigo-die-botschaft-2026-12-09.jpg\" target=\"_blank\" rel=\"noopener\">Ver o artigo em tamanho grande</a>",
     wz_eyebrow: "Evento realizado · 2 a 4 de outubro de 2026",
     wz_h2: "Taberna Tuga na Winzerfest de Döttingen: um sucesso!",
     wz_p_intro: "A presença da <strong>Associação Portuguesa Tuga</strong> na 73.ª Winzerfest de Döttingen, com a nossa <strong>Taberna Tuga</strong>, foi um sucesso e um êxito conseguido. Um resultado que só foi possível graças à <strong>união e ao trabalho de todos</strong>.",
@@ -1822,15 +1865,20 @@ const translations = {
     eventos_f1_local: "Winzerfest, Döttingen",
     eventos_f1_desc: "Este evento já decorreu e foi um sucesso! Três dias de gastronomia portuguesa, música e convívio na nossa Taberna Tuga, na Winzerfest de Döttingen. Obrigado a todos!",
     eventos_f2_data: "5 de dezembro de 2026",
-    eventos_f2_tag: "Brevemente",
+    eventos_f2_tag: "Realizado",
     eventos_f2_titulo: "Jantar de Natal da Associação Portuguesa Tuga",
     eventos_f2_local: "Castelo de Klingnau",
-    eventos_f2_desc: "Aperitivo às 16:00 e jantar às 20:00, com música ao vivo de Rui Vieira e muitas surpresas. Reservas limitadas.",
-    eventos_f3_data: "Sexta, 11 de dezembro de 2026",
-    eventos_f3_tag: "Brevemente",
+    eventos_f2_desc: "O nosso Jantar de Natal juntou 85 sócios, famílias e amigos no Castelo de Klingnau, com música ao vivo de Rui Vieira. Uma noite inesquecível, que até foi notícia no jornal Die Botschaft. Obrigado a todos! <a href=\"#noticia-botschaft\">Ler a notícia</a>",
+    eventos_f3_data: "11 de dezembro de 2026",
+    eventos_f3_tag: "Realizado",
     eventos_f3_titulo: "Reunião Anual de Prestação de Contas aos Sócios",
-    eventos_f3_local: "Local a designar · 20:00",
-    eventos_f3_desc: "Prestação de contas aos sócios, com a apresentação do relatório anual de contas, supervisionado por um revisor externo, e planeamento do ano de 2027. Contamos com a presença de todos os sócios!",
+    eventos_f3_local: "Reunião de sócios",
+    eventos_f3_desc: "Na reunião anual, os sócios receberam a prestação de contas da associação, com a apresentação do relatório anual de contas, e o planeamento do ano de 2027. Obrigado a todos os sócios que participaram!",
+    eventos_n1_desc: "Estamos a preparar o programa de 2027, com novos eventos para sócios, famílias e amigos. Fique atento ao nosso site e às nossas redes sociais!",
+    eventos_n1_local: "Klingnau e região",
+    eventos_n1_titulo: "Novos eventos em 2027",
+    eventos_n1_tag: "Brevemente",
+    eventos_n1_data: "2027",
     parceiros_eyebrow: "Parceiros & Patrocinadores",
     parceiros_h2: "Quem caminha ao nosso lado",
     parceiros_p: "Empresas e profissionais que apoiam a nossa missão e fortalecem a nossa comunidade na Suíça.",
@@ -1968,13 +2016,20 @@ const translations = {
     c2_h: "Traditionen", c2_p: "Wir halten die Traditionen lebendig, die uns verbinden.",
     c3_h: "Gastronomie", c3_p: "Geschmäcker, die zeigen, wer wir sind.",
     c4_h: "Geselligkeit", c4_p: "Momente, die Bande stärken und Erinnerungen schaffen.",
-    xmas_eyebrow: "Nächster Anlass",
+    xmas_eyebrow: "Stattgefunden",
     xmas_h2: "🎄 Weihnachtsessen der Associação Portuguesa Tuga",
-    xmas_intro: "Die <strong>Associação Portuguesa Tuga</strong> lädt mit der <strong>Taberna Tuga</strong> zu ihrem <strong>Weihnachtsessen</strong> ein: ein besonderes Weihnachtsfest für <strong>Mitglieder, Familien, Freunde</strong> und alle, die dabei sein möchten.",
-    xmas_list: "<li>📅 <strong>Samstag, 5. Dezember 2026</strong></li><li>📍 <strong>Schloss Klingnau</strong></li><li>🥂 Apéro ab <strong>16:00 Uhr</strong></li><li>🍽️ Abendessen ab <strong>20:00 Uhr</strong></li><li>🎶 Live-Musik mit <strong>Rui Vieira</strong></li>",
-    xmas_limited: "⚠️ <strong>Reservierungen begrenzt.</strong> Weitere Informationen werden zu einem späteren Zeitpunkt bekannt gegeben.",
-    xmas_contact: "Reservierungen und Informationen: <a href=\"tel:+41764025480\">076 402 54 80</a> · <a href=\"mailto:associacaoportuguesatugas@gmail.com\">associacaoportuguesatugas@gmail.com</a>",
-    xmas_outro: "Es wird <strong>Überraschungen</strong> geben, und wir sind sicher, dass wir gemeinsam ein wunderschönes Fest feiern werden!",
+    xmas_intro: "Am Samstag, 5. Dezember 2026, feierte die <strong>Associação Portuguesa Tuga</strong> ihr <strong>Weihnachtsessen</strong> im Schloss Klingnau. Es war ein besonderer Abend mit <strong>Mitgliedern, Familien und Freunden</strong> aus Portugal, der Schweiz und anderen Ländern.",
+    xmas_list: "<li>📅 <strong>Samstag, 5. Dezember 2026</strong></li><li>📍 <strong>Schloss Klingnau</strong></li><li>👥 <strong>85 Gäste</strong> an einem Tisch</li><li>🎶 Live-Musik mit <strong>Rui Vieira</strong></li><li>📰 Bericht in der Zeitung <strong>Die Botschaft</strong></li>",
+    xmas_limited: "❤️ <strong>Herzlichen Dank</strong> an alle Mitglieder, Helferinnen und Helfer, Partner und Gäste, die diesen Abend möglich gemacht haben!",
+    xmas_contact: "📰 <a href=\"#noticia-botschaft\">Zum Bericht in der «Botschaft»</a>",
+    xmas_outro: "Bis zur nächsten Weihnacht: Gemeinsam haben wir ein wunderschönes Fest gefeiert!",
+    news_eyebrow: "News · 9. Dezember 2026",
+    news_h2: "📰 Die Tuga in der «Botschaft»",
+    news_p1: "Die Regionalzeitung <strong>Die Botschaft</strong> hat über unser <strong>Weihnachtsessen im Schloss Klingnau</strong> berichtet: «Ausgelassene Weihnachtsfeier im Schloss».",
+    news_p2: "<strong>85 Menschen</strong> aus Portugal, der Schweiz und anderen Ländern sassen gemeinsam am Tisch. Genau das wollen wir: <strong>Integration, Austausch und Gemeinschaft</strong>.",
+    news_p3: "Der Artikel erzählt auch von unseren nächsten Projekten: bezahlbare Deutschkurse, ein Vereinslokal als Anlaufstelle und mehr nützliche Informationen für das Leben in der Schweiz.",
+    news_p4: "Herzlichen Dank an Daniela von Dach und Die Botschaft für den schönen Bericht – und an alle Mitglieder, Helferinnen und Helfer, Partner und Gäste, die diesen Abend möglich gemacht haben. ❤️🇵🇹🇨🇭",
+    news_cap: "Die Botschaft, 9. Dezember 2026, Seite 7 · <a href=\"assets/eventos/artigo-die-botschaft-2026-12-09.jpg\" target=\"_blank\" rel=\"noopener\">Artikel in voller Grösse ansehen</a>",
     wz_eyebrow: "Vergangener Anlass · 2. bis 4. Oktober 2026",
     wz_h2: "Taberna Tuga am Winzerfest Döttingen: ein voller Erfolg!",
     wz_p_intro: "Der Auftritt der <strong>Associação Portuguesa Tuga</strong> mit unserer <strong>Taberna Tuga</strong> am 73. Winzerfest Döttingen war ein voller Erfolg. Ein Ergebnis, das nur dank des <strong>Zusammenhalts und der Arbeit aller</strong> möglich war.",
@@ -2025,15 +2080,20 @@ const translations = {
     eventos_f1_local: "Winzerfest, Döttingen",
     eventos_f1_desc: "Dieser Anlass hat bereits stattgefunden und war ein voller Erfolg! Drei Tage portugiesische Küche, Musik und Geselligkeit in unserer Taberna Tuga am Winzerfest Döttingen. Danke an alle!",
     eventos_f2_data: "5. Dezember 2026",
-    eventos_f2_tag: "Demnächst",
+    eventos_f2_tag: "Stattgefunden",
     eventos_f2_titulo: "Weihnachtsessen der Associação Portuguesa Tuga",
     eventos_f2_local: "Schloss Klingnau",
-    eventos_f2_desc: "Apéro ab 16:00 Uhr und Abendessen ab 20:00 Uhr, mit Live-Musik von Rui Vieira und vielen Überraschungen. Reservierungen begrenzt.",
-    eventos_f3_data: "Freitag, 11. Dezember 2026",
-    eventos_f3_tag: "Demnächst",
+    eventos_f2_desc: "Unser Weihnachtsessen brachte 85 Mitglieder, Familien und Freunde im Schloss Klingnau zusammen, mit Live-Musik von Rui Vieira. Ein unvergesslicher Abend, über den sogar die Zeitung «Die Botschaft» berichtet hat. Danke an alle! <a href=\"#noticia-botschaft\">Zum Bericht</a>",
+    eventos_f3_data: "11. Dezember 2026",
+    eventos_f3_tag: "Stattgefunden",
     eventos_f3_titulo: "Jahresversammlung mit Rechenschaftsbericht an die Mitglieder",
-    eventos_f3_local: "Ort wird noch bekanntgegeben · 20:00 Uhr",
-    eventos_f3_desc: "Rechenschaft gegenüber den Mitgliedern mit Präsentation der Jahresrechnung, geprüft durch einen externen Revisor, sowie Planung des Jahres 2027. Wir zählen auf die Teilnahme aller Mitglieder!",
+    eventos_f3_local: "Mitgliederversammlung",
+    eventos_f3_desc: "An der Jahresversammlung erhielten die Mitglieder den Rechenschaftsbericht des Vereins mit der Präsentation der Jahresrechnung sowie die Planung für das Jahr 2027. Danke an alle Mitglieder, die dabei waren!",
+    eventos_n1_desc: "Wir planen das Programm für 2027 mit neuen Anlässen für Mitglieder, Familien und Freunde. Bleiben Sie auf unserer Website und in unseren sozialen Medien auf dem Laufenden!",
+    eventos_n1_local: "Klingnau und Region",
+    eventos_n1_titulo: "Neue Anlässe 2027",
+    eventos_n1_tag: "Demnächst",
+    eventos_n1_data: "2027",
     parceiros_eyebrow: "Partner & Sponsoren",
     parceiros_h2: "Wer an unserer Seite steht",
     parceiros_p: "Unternehmen und Fachleute, die unsere Mission unterstützen und unsere Gemeinschaft in der Schweiz stärken.",
