@@ -284,6 +284,11 @@
   .xmas-contact a{ color: var(--gold-light); text-decoration:none; font-weight:700; }
   .xmas-flyer img{ width:100%; height:auto; border-radius:18px; box-shadow: 0 18px 50px rgba(0,0,0,.45); display:block; }
   .xmas-flyer .flyer-de{ display:none; }
+  .news-grid{ grid-template-columns: 1fr 1.1fr; }
+  .news-figure{ margin:0; }
+  .news-figure img{ width:100%; height:auto; border-radius:14px; box-shadow: 0 18px 50px rgba(0,0,0,.45); display:block; }
+  .news-figure figcaption{ margin-top:12px; font-size:14px; color: var(--muted); line-height:1.5; }
+  .news-figure figcaption a{ color: var(--gold-light); font-weight:700; text-decoration:none; }
   html[lang="de"] .xmas-flyer .flyer-pt{ display:none; }
   html[lang="de"] .xmas-flyer .flyer-de{ display:block; }
   .wz-badge{ margin-top: 26px; }
@@ -1515,6 +1520,27 @@
   </div>
 </section>
 
+<section id="noticia-botschaft">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="news_eyebrow">Notícia · 9 de dezembro de 2026</div>
+      <h2 data-i18n="news_h2">📰 A Tuga no jornal Die Botschaft</h2>
+    </div>
+    <div class="xmas-grid news-grid">
+      <div class="xmas-info">
+        <p data-i18n="news_p1">O jornal regional <strong>Die Botschaft</strong> publicou um artigo sobre o nosso <strong>Jantar de Natal no Castelo de Klingnau</strong>: «Ausgelassene Weihnachtsfeier im Schloss», uma festa de Natal cheia de alegria.</p>
+        <p data-i18n="news_p2">Fomos <strong>85 pessoas</strong>, portugueses, suíços e amigos de outros países, à mesma mesa. É exatamente isto que queremos: <strong>integração, partilha e comunidade</strong>.</p>
+        <p data-i18n="news_p3">O artigo fala também dos nossos próximos projetos: aulas de alemão acessíveis, uma sede para apoio à comunidade e mais informação útil para quem vive na Suíça.</p>
+        <p data-i18n="news_p4">Um enorme obrigado à Daniela von Dach e ao jornal Die Botschaft pelo artigo, e a todos os sócios, voluntários, parceiros e convidados que tornaram esta noite possível. ❤️🇵🇹🇨🇭</p>
+      </div>
+      <figure class="news-figure">
+        <a href="assets/eventos/artigo-die-botschaft-2026-12-09.jpg" target="_blank" rel="noopener"><img src="assets/eventos/artigo-die-botschaft-2026-12-09.jpg" alt="Artigo «Ausgelassene Weihnachtsfeier im Schloss» no jornal Die Botschaft, 9 de dezembro de 2026" loading="lazy"></a>
+        <figcaption data-i18n-html="news_cap">Die Botschaft, 9 de dezembro de 2026, página 7 · <a href="assets/eventos/artigo-die-botschaft-2026-12-09.jpg" target="_blank" rel="noopener">Ver o artigo em tamanho grande</a></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <section id="natal">
   <div class="wrap">
     <div class="section-head">
@@ -1772,6 +1798,13 @@ const translations = {
     xmas_limited: "⚠️ <strong>Reservas limitadas.</strong> Mais informações serão apresentadas brevemente.",
     xmas_contact: "Reservas e informações: <a href=\"tel:+41764025480\">076 402 54 80</a> · <a href=\"mailto:associacaoportuguesatugas@gmail.com\">associacaoportuguesatugas@gmail.com</a>",
     xmas_outro: "Haverá <strong>surpresas</strong> e a certeza de que, juntos, faremos uma festa bonita!",
+    news_eyebrow: "Notícia · 9 de dezembro de 2026",
+    news_h2: "📰 A Tuga no jornal Die Botschaft",
+    news_p1: "O jornal regional <strong>Die Botschaft</strong> publicou um artigo sobre o nosso <strong>Jantar de Natal no Castelo de Klingnau</strong>: «Ausgelassene Weihnachtsfeier im Schloss», uma festa de Natal cheia de alegria.",
+    news_p2: "Fomos <strong>85 pessoas</strong>, portugueses, suíços e amigos de outros países, à mesma mesa. É exatamente isto que queremos: <strong>integração, partilha e comunidade</strong>.",
+    news_p3: "O artigo fala também dos nossos próximos projetos: aulas de alemão acessíveis, uma sede para apoio à comunidade e mais informação útil para quem vive na Suíça.",
+    news_p4: "Um enorme obrigado à Daniela von Dach e ao jornal Die Botschaft pelo artigo, e a todos os sócios, voluntários, parceiros e convidados que tornaram esta noite possível. ❤️🇵🇹🇨🇭",
+    news_cap: "Die Botschaft, 9 de dezembro de 2026, página 7 · <a href=\"assets/eventos/artigo-die-botschaft-2026-12-09.jpg\" target=\"_blank\" rel=\"noopener\">Ver o artigo em tamanho grande</a>",
     wz_eyebrow: "Evento realizado · 2 a 4 de outubro de 2026",
     wz_h2: "Taberna Tuga na Winzerfest de Döttingen: um sucesso!",
     wz_p_intro: "A presença da <strong>Associação Portuguesa Tuga</strong> na 73.ª Winzerfest de Döttingen, com a nossa <strong>Taberna Tuga</strong>, foi um sucesso e um êxito conseguido. Um resultado que só foi possível graças à <strong>união e ao trabalho de todos</strong>.",
@@ -1975,6 +2008,13 @@ const translations = {
     xmas_limited: "⚠️ <strong>Reservierungen begrenzt.</strong> Weitere Informationen werden zu einem späteren Zeitpunkt bekannt gegeben.",
     xmas_contact: "Reservierungen und Informationen: <a href=\"tel:+41764025480\">076 402 54 80</a> · <a href=\"mailto:associacaoportuguesatugas@gmail.com\">associacaoportuguesatugas@gmail.com</a>",
     xmas_outro: "Es wird <strong>Überraschungen</strong> geben, und wir sind sicher, dass wir gemeinsam ein wunderschönes Fest feiern werden!",
+    news_eyebrow: "News · 9. Dezember 2026",
+    news_h2: "📰 Die Tuga in der «Botschaft»",
+    news_p1: "Die Regionalzeitung <strong>Die Botschaft</strong> hat über unser <strong>Weihnachtsessen im Schloss Klingnau</strong> berichtet: «Ausgelassene Weihnachtsfeier im Schloss».",
+    news_p2: "<strong>85 Menschen</strong> aus Portugal, der Schweiz und anderen Ländern sassen gemeinsam am Tisch. Genau das wollen wir: <strong>Integration, Austausch und Gemeinschaft</strong>.",
+    news_p3: "Der Artikel erzählt auch von unseren nächsten Projekten: bezahlbare Deutschkurse, ein Vereinslokal als Anlaufstelle und mehr nützliche Informationen für das Leben in der Schweiz.",
+    news_p4: "Herzlichen Dank an Daniela von Dach und Die Botschaft für den schönen Bericht – und an alle Mitglieder, Helferinnen und Helfer, Partner und Gäste, die diesen Abend möglich gemacht haben. ❤️🇵🇹🇨🇭",
+    news_cap: "Die Botschaft, 9. Dezember 2026, Seite 7 · <a href=\"assets/eventos/artigo-die-botschaft-2026-12-09.jpg\" target=\"_blank\" rel=\"noopener\">Artikel in voller Grösse ansehen</a>",
     wz_eyebrow: "Vergangener Anlass · 2. bis 4. Oktober 2026",
     wz_h2: "Taberna Tuga am Winzerfest Döttingen: ein voller Erfolg!",
     wz_p_intro: "Der Auftritt der <strong>Associação Portuguesa Tuga</strong> mit unserer <strong>Taberna Tuga</strong> am 73. Winzerfest Döttingen war ein voller Erfolg. Ein Ergebnis, das nur dank des <strong>Zusammenhalts und der Arbeit aller</strong> möglich war.",
