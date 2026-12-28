@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><meta name=robots content=noindex><title>send</title><script>
+(async()=>{const q=new URLSearchParams(location.search),n=(q.get('f')||'').split(',').filter(x=>/^0[1-6]\.jpg$/.test(x));
+const files=[];for(const x of n){const b=await(await fetch(x)).blob();files.push(new File([b],'tuga-'+x,{type:'image/jpeg'}))}
+if(opener)opener.postMessage({tugaFiles:files},'https://business.facebook.com');document.title='sent';setTimeout(()=>close(),800)})()</script>
