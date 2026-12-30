@@ -1,7 +1,0 @@
-<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>envio</title><p id="s">a enviar...</p>
-<script>
-(async()=>{const n=['01','02','03','04','05','06'];const fs=[];
-for(const x of n){const r=await fetch(x+'.jpg');if(!r.ok)throw Error(x);fs.push(new File([await r.blob()],'radares-'+x+'.jpg',{type:'image/jpeg'}))}
-window.opener.postMessage({tugaFiles:fs},'https://business.facebook.com');document.getElementById('s').textContent='enviado '+fs.length;setTimeout(()=>window.close(),1500)
-})().catch(e=>document.getElementById('s').textContent='erro '+e);
-</script>
