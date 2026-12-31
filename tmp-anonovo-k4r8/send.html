@@ -1,6 +1,0 @@
-<!DOCTYPE html><meta charset="utf-8"><meta name="robots" content="noindex"><title>envio</title><p id="s">a enviar...</p>
-<script>
-(async()=>{const r=await fetch('ano-novo-tuga-2027.mp4');if(!r.ok)throw Error(r.status);const f=new File([await r.blob()],'ano-novo-tuga-2027.mp4',{type:'video/mp4'});
-window.opener.postMessage({tugaFiles:[f]},'https://business.facebook.com');document.getElementById('s').textContent='enviado '+f.size;setTimeout(()=>window.close(),1500)
-})().catch(e=>document.getElementById('s').textContent='erro '+e);
-</script>
